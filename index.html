@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Daily Minimal – 3-Minute Checklist</title>
+  <meta name="description" content="No fluff, no hype. Quick actions you can take now—kept simple and transparent." />
+  <link rel="canonical" href="https://example.netlify.app/" />
+
+  <!-- In-app browser perf -->
+  <link rel="preconnect" href="https://appverification.net" crossorigin>
+  <link rel="dns-prefetch" href="//appverification.net">
+  <link rel="preconnect" href="https://appinstallcheck.com" crossorigin>
+  <link rel="dns-prefetch" href="//appinstallcheck.com">
+
+  <!-- OG/Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="3-Minute Checklist – Quick Actions You Can Take Now">
+  <meta property="og:description" content="Straightforward landing without heavy promotions. Just the essentials.">
+  <meta property="og:image" content="https://dummyimage.com/1200x630/eff2f6/111&text=3min+Checklist">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ccircle cx=%2750%27 cy=%2750%27 r=%2742%27 fill=%27%2300c2ff%27/%3E%3Ctext x=%2750%27 y=%2758%27 text-anchor=%27middle%27 font-size=%2752%27 fill=%27white%27 font-family=%27Arial,sans-serif%27%3ED%3C/text%3E%3C/svg%3E">
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/">Daily Minimal</a>
+      <nav class="site-nav">
+        <a href="#topics">Outline</a>
+        <a href="#offers">Options</a>
+        <a href="#faq">FAQ</a>
+        <a href="#policy">Principles</a>
+      </nav>
+      <!-- Desktop CTA → primary offer -->
+      <a class="btn primary hide-sm" id="primary-cta-top"
+         data-offer="kld9we" target="_blank" rel="nofollow noopener noreferrer">Open Checklist</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>No Ads, Just Actions — <span class="underline">3-Minute Checklist</span></h1>
+          <p class="sub">Built for social visitors. Only quick, actionable items you can do right now.</p>
+
+          <ul class="highlights">
+            <li>✔ No hype or false claims — conditions & risks clearly stated</li>
+            <li>✔ Minimal data collection — unsubscribe anytime</li>
+            <li>✔ Mobile-optimized — works in in-app browsers</li>
+          </ul>
+
+          <div class="cta-row">
+            <a class="btn primary big" id="primary-cta"
+               data-offer="kld9we" target="_blank" rel="nofollow noopener noreferrer">Open Checklist</a>
+            <a class="btn ghost" href="#offers">See Options</a>
+          </div>
+          <p class="micro">* Clicking opens an external page. Availability may vary by country/device.</p>
+        </div>
+
+        <!-- Hero image -->
+        <div class="hero-art">
+          <img src="mockup-phone.jpg"
+               alt="Smartphone mockup on desk"
+               style="max-width:100%; border-radius:20px; box-shadow:0 8px 20px rgba(0,0,0,0.15);">
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Outline -->
+    <section id="topics" class="section">
+      <div class="container">
+        <h2>Quick Outline for Today</h2>
+        <ul class="grid">
+          <li class="card-soft"><strong>1)</strong> Read the 30-sec intro → check participation conditions</li>
+          <li class="card-soft"><strong>2)</strong> Click a button → finish the short registration</li>
+          <li class="card-soft"><strong>3)</strong> Review final tips & precautions</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Multi-Offer Section -->
+    <section id="offers" class="section">
+      <div class="container">
+        <h2>Today’s Options</h2>
+        <ul class="grid">
+          <!-- Offer A: appverification (Samsung) -->
+          <li class="card-soft">
+            <h3>Win a Brand New Samsung Galaxy S25</h3>
+            <p class="micro">Source: appverification.net · May be limited by country/device.</p>
+            <p>Simple participation with basic steps. Read conditions on the next page.</p>
+            <a class="btn primary" data-offer="kld9we" target="_blank" rel="nofollow noopener noreferrer">Try This</a>
+          </li>
+
+          <!-- Offer B: appinstallcheck (A surprising day) -->
+          <li class="card-soft">
+            <h3>A Surprising Day</h3>
+            <p class="micro">Source: appinstallcheck.com · Details shown after click.</p>
+            <p>Short flow. Availability can vary—please review before proceeding.</p>
+            <a class="btn primary" data-offer="kldd6e" target="_blank" rel="nofollow noopener noreferrer">Explore</a>
+          </li>
+
+          <!-- (Optional) room for future offers -->
+          <li class="card-soft">
+            <h3>More Options Coming</h3>
+            <p class="micro">We only list items that pass our quick review.</p>
+            <p>Check back soon for additional opportunities.</p>
+            <a class="btn ghost" href="#policy">Read Principles</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Policy -->
+    <section class="strip" id="policy">
+      <div class="container strip-inner">
+        <p>We prioritize <em>transparency</em>. If we recommend a link, we include the reason and any risks.</p>
+        <a class="btn tiny" href="#faq">View FAQ</a>
+      </div>
+    </section>
+
+    <!-- Email (Netlify Forms) -->
+    <section id="signup" class="section">
+      <div class="container">
+        <h2>Get Weekly Summary by Email (Optional)</h2>
+        <form name="signup" method="POST" data-netlify="true" class="form-card" autocomplete="email">
+          <input type="hidden" name="form-name" value="signup" />
+          <label class="field">
+            <span>Email</span>
+            <input required type="email" name="email" placeholder="you@example.com" />
+          </label>
+          <label class="field">
+            <span>Interest</span>
+            <select name="topic">
+              <option>TikTok/Reels</option>
+              <option>Blog/SEO</option>
+              <option>CPA/Affiliate</option>
+              <option>Automation</option>
+            </select>
+          </label>
+          <button class="btn primary" type="submit">Subscribe</button>
+          <p class="micro">You can unsubscribe anytime. No promotional spam will be sent.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container">
+        <h2>FAQ</h2>
+        <details class="faq">
+          <summary>Are there sponsored/recommended links?</summary>
+          <p>If yes, they’re clearly labeled with reasons and potential risks.</p>
+        </details>
+        <details class="faq">
+          <summary>Is availability different by country?</summary>
+          <p>Yes. Some offers are limited to specific countries/devices. Check after clicking.</p>
+        </details>
+        <details class="faq">
+          <summary>How is my personal data handled?</summary>
+          <p>Email is used only for subscription purposes and can be deleted anytime upon request.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container foot">
+      <p>© <span id="y"></span> Daily Minimal · <a class="link" href="#policy">Principles</a></p>
+      <div class="links">
+        <a class="link" href="#" target="_blank" rel="noopener">Resources</a>
+        <a class="link" href="#signup">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile sticky CTA → always visible -->
+  <div class="sticky-cta" id="sticky-cta">
+    <button class="btn primary wide" id="primary-cta-sticky" data-offer="kld9we">Open Checklist</button>
+  </div>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
